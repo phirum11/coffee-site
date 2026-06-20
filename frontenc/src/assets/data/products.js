@@ -1,0 +1,80 @@
+export const products = [
+    {
+        id: 1,
+        image: 'https://images.unsplash.com/photo-1559525839-b184a4d698c7?q=80&w=800&auto=format&fit=crop',
+        title: 'Ethiopia Yirgacheffe',
+        roastLevel: 'Light Roast',
+        origin: 'Africa',
+        flavorNotes: 'Jasmine, Bergamot, Honey',
+        flavorCategory: 'Fruity',
+        roastProfilePosition: 20,
+        roastProfileLabel: 'Light',
+        price: 24.00,
+        tags: ['new']
+    },
+    {
+        id: 2,
+        image: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?q=80&w=800&auto=format&fit=crop',
+        title: 'Colombia Supremo',
+        roastLevel: 'Medium Roast',
+        origin: 'Americas',
+        flavorNotes: 'Caramel, Red Apple, Cocoa',
+        flavorCategory: 'Chocolatey',
+        roastProfilePosition: 50,
+        roastProfileLabel: 'Medium',
+        price: 22.00,
+        tags: ['new']
+    },
+    {
+        id: 3,
+        image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=800&auto=format&fit=crop',
+        title: 'Sumatra Mandheling',
+        roastLevel: 'Dark Roast',
+        origin: 'Asia',
+        flavorNotes: 'Dark Chocolate, Earth, Spice',
+        flavorCategory: 'Chocolatey',
+        roastProfilePosition: 85,
+        roastProfileLabel: 'Dark',
+        price: 26.00,
+        tags: ['new']
+    },
+    {
+        id: 4,
+        image: 'https://images.unsplash.com/photo-1620189507195-68309c04c4d0?q=80&w=800&auto=format&fit=crop',
+        title: 'Kenya AA',
+        roastLevel: 'Light Roast',
+        origin: 'Africa',
+        flavorNotes: 'Blackberry, Grapefruit, Winey',
+        flavorCategory: 'Fruity',
+        roastProfilePosition: 15,
+        roastProfileLabel: 'Light',
+        price: 28.00,
+        tags: []
+    },
+    {
+        id: 5,
+        image: 'https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=800&auto=format&fit=crop',
+        title: 'Brazil Cerrado',
+        roastLevel: 'Medium Roast',
+        origin: 'Americas',
+        flavorNotes: 'Roasted Almond, Milk Chocolate',
+        flavorCategory: 'Nutty',
+        roastProfilePosition: 45,
+        roastProfileLabel: 'Medium',
+        price: 20.00,
+        tags: []
+    },
+    {
+        id: 6,
+        image: 'https://images.unsplash.com/photo-1610889556528-9a770e32642f?q=80&w=800&auto=format&fit=crop',
+        title: 'Guatemala Antigua',
+        roastLevel: 'Dark Roast',
+        origin: 'Americas',
+        flavorNotes: 'Cocoa Nibs, Baking Spice',
+        flavorCategory: 'Chocolatey',
+        roastProfilePosition: 75,
+        roastProfileLabel: 'Dark',
+        price: 23.00,
+        tags: []
+    }
+];
